@@ -4,7 +4,7 @@ import { useState } from "react";
 
 export default function Lotto() {
     const [tags, setTags] = useState();
-
+    
     const handleOk = () => {
         let arr = [];
 
@@ -17,7 +17,6 @@ export default function Lotto() {
 
         let bonus = arr.splice(-1);
         arr.sort((a, b) => (a - b));
-        console.log(arr, bonus);
 
         let tm = arr.concat(bonus);
         tm = tm.map(item => <Ball n={item} key={`b${item}`} />)

@@ -1,6 +1,7 @@
-// import MyDiv1 from "./components/03/MyDiv1";
-// import MyList from "./components/04/MyList";
-import Lotto from "./05/Lotto";
+import MyClock from "./02/MyClock";
+// import MyDiv1 from "./03/MyDiv1";
+// import MyList from "./04/MyList";
+// import Lotto from "./05/Lotto";
 
 function App() {
     return (
@@ -10,8 +11,9 @@ function App() {
             </header>
 
             <main className="grow w-full flex justify-center items-center">
+                <MyClock />
                 {/* <MyList /> */}
-                <Lotto />
+                {/* <Lotto /> */}
             </main>
 
             <footer className="flex justify-center items-center bg-yellow-300">
