@@ -1,58 +1,22 @@
-import UserCard from './components/UserCard';
-import LikeButton from './components/LikeButton';
-import InputExample from './components/InputExample';
-import GreetingForm from './components/GreetingForm';
-import FormPractice from './components/FormPractice';
-import TaskList from './components/TaskList';
-import UserList from './components/UserList';
-import ProductList from './components/ProductList';
-import MemoInput from './components/MemoInput';
+// import MyDiv1 from "./components/03/MyDiv1";
+// import MyList from "./components/04/MyList";
+import Lotto from "./05/Lotto";
 
 function App() {
-    const isLoggedIn = true;
-    const hasNewMessage = false;
-
-    let content;
-
-    if (isLoggedIn) {
-        content = <p>환영합니다</p>;
-    } else {
-        content = <p>로그인해주세요</p>;
-    }
-
-    const list = ['사과', '바나나', '포도'];
-    const taskList = ['운동하기', '공부하기', '요리하기'];
-
     return (
-        <div>
-            <div style={{display:'none'}}>
-                <UserCard name="김민철" age="33" />
-                <LikeButton />
-                <InputExample />
-                <GreetingForm />
-                <FormPractice />
+        <div className="flex flex-col w-full h-screen mx-auto">
+            <header className="flex justify-center items-center bg-blue-300">
+                <p>헤더</p>
+            </header>
 
+            <main className="grow w-full flex justify-center items-center">
+                {/* <MyList /> */}
+                <Lotto />
+            </main>
 
-                <p>{isLoggedIn ? '환영합니다' : '로그인해주세요'}</p>
-                <p>{hasNewMessage && 'test'}</p>
-
-                {content}
-
-                <ul>
-                    {list.map((item, index) => (
-                        <li key={index}>{item}</li>
-                    ))}
-                </ul>
-
-                <TaskList tasks={taskList} />
-
-                <UserList />
-
-                <ProductList />
-            </div>
-            <div>
-                <MemoInput />
-            </div>
+            <footer className="flex justify-center items-center bg-yellow-300">
+                푸터
+            </footer>
         </div>
     );
 }
